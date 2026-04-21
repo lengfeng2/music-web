@@ -25,19 +25,19 @@
       <div class="player-controls">
         <div class="control-buttons">
           <el-button circle @click="togglePlayMode" :title="playModeText">
-            <el-icon v-if="playMode === 'sequence'"><Sort /></el-icon>
-            <el-icon v-else-if="playMode === 'loop'"><Refresh /></el-icon>
-            <el-icon v-else><Random /></el-icon>
+            <el-icon v-if="playMode === 'sequence'"><Grid /></el-icon>
+            <el-icon v-else-if="playMode === 'loop'"><RefreshRight /></el-icon>
+            <el-icon v-else><Share /></el-icon>
           </el-button>
           <el-button circle size="large" @click="prevSong">
-            <el-icon><DArrowLeft /></el-icon>
+            <el-icon><DoubleLeft /></el-icon>
           </el-button>
           <el-button type="primary" circle size="large" class="play-btn" @click="togglePlay">
             <el-icon v-if="isPlaying"><VideoPause /></el-icon>
             <el-icon v-else><VideoPlay /></el-icon>
           </el-button>
           <el-button circle size="large" @click="nextSong">
-            <el-icon><DArrowRight /></el-icon>
+            <el-icon><DoubleRight /></el-icon>
           </el-button>
           <el-button circle @click="togglePlaylist" :title="播放列表">
             <el-icon><List /></el-icon>
@@ -112,8 +112,8 @@
 import { computed, ref, watch } from 'vue'
 import { useStore } from 'vuex'
 import { 
-  VideoPlay, VideoPause, DArrowLeft, DArrowRight, 
-  Random, Refresh, Sort, List, Delete,
+  VideoPlay, VideoPause, DoubleLeft, DoubleRight, 
+  Share, RefreshRight, Grid, List, Delete,
   Microphone, VolumeFull, CircleClose
 } from '@element-plus/icons-vue'
 import type { Song } from '@/types'
