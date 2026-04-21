@@ -59,7 +59,7 @@
       
       <div class="volume-controls">
         <el-button circle @click="toggleMute">
-          <el-icon v-if="volume === 0"><MicrophoneOff /></el-icon>
+          <el-icon v-if="volume === 0"><CircleClose /></el-icon>
           <el-icon v-else-if="volume < 0.5"><Microphone /></el-icon>
           <el-icon v-else><VolumeFull /></el-icon>
         </el-button>
@@ -114,7 +114,7 @@ import { useStore } from 'vuex'
 import { 
   VideoPlay, VideoPause, DArrowLeft, DArrowRight, 
   Random, Refresh, Sort, List, Delete,
-  Microphone, MicrophoneOff, VolumeFull
+  Microphone, VolumeFull, CircleClose
 } from '@element-plus/icons-vue'
 import type { Song } from '@/types'
 
