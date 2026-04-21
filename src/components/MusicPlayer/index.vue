@@ -30,14 +30,14 @@
             <el-icon v-else><Share /></el-icon>
           </el-button>
           <el-button circle size="large" @click="prevSong">
-            <el-icon><DoubleLeft /></el-icon>
+            <el-icon><ArrowLeft /></el-icon>
           </el-button>
           <el-button type="primary" circle size="large" class="play-btn" @click="togglePlay">
             <el-icon v-if="isPlaying"><VideoPause /></el-icon>
             <el-icon v-else><VideoPlay /></el-icon>
           </el-button>
           <el-button circle size="large" @click="nextSong">
-            <el-icon><DoubleRight /></el-icon>
+            <el-icon><ArrowRight /></el-icon>
           </el-button>
           <el-button circle @click="togglePlaylist" :title="播放列表">
             <el-icon><List /></el-icon>
@@ -112,7 +112,7 @@
 import { computed, ref, watch } from 'vue'
 import { useStore } from 'vuex'
 import { 
-  VideoPlay, VideoPause, DoubleLeft, DoubleRight, 
+  VideoPlay, VideoPause, ArrowLeft, ArrowRight, 
   Share, RefreshRight, Grid, List, Delete,
   Microphone, VolumeFull, CircleClose
 } from '@element-plus/icons-vue'
