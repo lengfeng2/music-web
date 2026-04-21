@@ -181,7 +181,9 @@ const formatDuration = (seconds: number) => {
         
         .song-title {
           color: var(--text-color);
-          @extend .text-ellipsis;
+          overflow: hidden;
+          text-overflow: ellipsis;
+          white-space: nowrap;
         }
       }
     }

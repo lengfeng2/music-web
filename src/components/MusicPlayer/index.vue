@@ -313,14 +313,18 @@ watch(isPlaying, (val) => {
       font-size: 14px;
       color: var(--text-color);
       margin: 0;
-      @extend .text-ellipsis;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
     }
     
     .song-artist {
       font-size: 12px;
       color: var(--text-lighter);
       margin: 4px 0 0 0;
-      @extend .text-ellipsis;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
     }
   }
 }

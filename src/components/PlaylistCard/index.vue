@@ -121,14 +121,20 @@ const formatPlayCount = (count: number) => {
     margin: 0;
     line-height: 1.5;
     height: 42px;
-    @extend .text-ellipsis-2;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
   
   .card-desc {
     font-size: 12px;
     color: var(--text-lighter);
     margin: 8px 0;
-    @extend .text-ellipsis;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
   }
   
   .card-creator {
